@@ -1,0 +1,2 @@
+Based on the assignment:
+Design a simple calculator  so that when the user click on any of the three radio buttons, the corresponding button(Add, Subtract, Multiply) should remain in display while the others are made invisible. When the user enters values into the textboxes, and clicks on the button, the result should display in a message box while the textboxes are cleared the same time.
