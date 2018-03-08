@@ -1,1 +1,1 @@
-Copyright 2018 Aperstech Inc
+Copyright 2018 Aperstech Inc and Tee SA
